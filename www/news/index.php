@@ -1,8 +1,8 @@
-<?
+<?php
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetTitle("Новости компании");
 ?>
-<p><?$APPLICATION->IncludeComponent("bitrix:news", ".default", array(
+<p><?$APPLICATION->IncludeComponent("bitrix:news.list", "custom_news", array(
 	"IBLOCK_TYPE" => "news",
 	"IBLOCK_ID" => "1",
 	"NEWS_COUNT" => "20",
@@ -27,7 +27,7 @@ $APPLICATION->SetTitle("Новости компании");
 	"AJAX_OPTION_JUMP" => "N",
 	"AJAX_OPTION_STYLE" => "Y",
 	"AJAX_OPTION_HISTORY" => "N",
-	"CACHE_TYPE" => "A",
+	"CACHE_TYPE" => "N",
 	"CACHE_TIME" => "36000000",
 	"CACHE_FILTER" => "N",
 	"CACHE_GROUPS" => "Y",

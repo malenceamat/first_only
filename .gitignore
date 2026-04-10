@@ -15,3 +15,7 @@ docker-compose.override.yml
 /www/bitrix/
 /www/upload/
 /www/bitrix/cache/
+www/bitrix/managed_cache/
+www/bitrix/cache/
+www/bitrix/stack_cache/
+www\bitrix\managed_cache
