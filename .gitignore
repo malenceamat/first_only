@@ -1,0 +1,17 @@
+.idea
+.vscode
+.fleet
+logs
+.env
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/upload/
+/bitrix/backup/
+/bitrix/tmp/
+/bitrix/php_interface/dbconn.php
+.env
+docker-compose.override.yml
+/www/bitrix/
+/www/upload/
+/www/bitrix/cache/
