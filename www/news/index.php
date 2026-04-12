@@ -89,4 +89,22 @@ $APPLICATION->SetTitle("Новости компании");
 	),
 	false
 );?></p>
+
+
+<?$APPLICATION->IncludeComponent(
+    "bitrix:form.result.new",
+    "custom_form",
+    array(
+        "WEB_FORM_ID" => "1",
+        "IGNORE_CUSTOM_TEMPLATE" => "N",
+        "USE_EXTENDED_ERRORS" => "Y",
+        "CACHE_TYPE" => "A",
+        "CACHE_TIME" => "3600",
+        "LIST_URL" => "",
+        "EDIT_URL" => "",
+        "SUCCESS_URL" => ""
+    )
+);?>
+
+
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
